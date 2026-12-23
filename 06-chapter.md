@@ -222,3 +222,71 @@ Bod 11 napokon ruší aj rezortný výnos z roku 2010 upravujúci podrobnosti o 
 Záverečné ustanovenie § 64 predstavuje štandardnú transpozičnú (notifikačnú) klauzulu, akou slovenský zákonodarca uzatvára prakticky každý zákon, ktorým sa do vnútroštátneho právneho poriadku preberajú záväzné akty práva Európskej únie. Odsek 1 deklaruje, že zákon slúži ako transpozičný nástroj pre konkrétne smernice Európskej únie vymenované v prílohe č. 11 zákona – v prípade ochrany ovzdušia ide predovšetkým o smernicu o kvalite okolitého ovzdušia a čistejšom ovzduší pre Európu, smernicu o znižovaní národných emisií určitých látok znečisťujúcich ovzdušie a smernicu o priemyselných emisiách vrátane jej osobitných ustanovení o veľkých a stredných spaľovacích zariadeniach a spaľovniach odpadov, ktorých obsah je premietnutý do jednotlivých vecných ustanovení zákona rozobraných v predchádzajúcich kapitolách tohto komentára. Táto formálna deklarácia má význam nielen informačný, ale aj výkladový – pri interpretácii sporných alebo nejasných ustanovení zákona je potrebné vychádzať z eurokonformného výkladu, teda vykladať vnútroštátnu normu v súlade s účelom a znením transponovanej smernice, a v prípade rozporu uprednostniť výklad zodpovedajúci právu Únie.
 
 Odsek 2 dopĺňa osobitnú notifikačnú formulu vzťahujúcu sa na súlad zákona so smernicou upravujúcou postup pri poskytovaní informácií v oblasti technických predpisov a pravidiel vzťahujúcich sa na služby informačnej spoločnosti (tzv. notifikačná smernica). Táto formulácia potvrdzuje, že tie ustanovenia zákona, ktoré majú povahu technického predpisu v zmysle uvedenej smernice (napríklad požiadavky na kvalitu palív alebo regulované výrobky podľa § 37 a § 38), boli pred prijatím zákona riadne notifikované Európskej komisii, čím sa predišlo riziku procesnej vady spočívajúcej v nenotifikovaní technického predpisu, ktorá by inak mohla viesť k jeho neaplikovateľnosti voči jednotlivcom. Spolu s § 62 a § 63 tak § 64 uzatvára zákon štandardnou trojicou legislatívno-technických ustanovení – splnomocnením na vykonávaciu úpravu, zrušením predchádzajúcej právnej úpravy a potvrdením súladu s právom Európskej únie – ktorá je nevyhnutným predpokladom jeho bezproblémového fungovania v systéme slovenského aj únijného práva.
+
+### Čl. VI
+
+**Doslovné znenie:**
+
+> Zákon č. 201/2009 Z. z. o štátnej hydrologickej službe a štátnej meteorologickej službe v znení zákona č. 39/2013 Z. z. sa mení a dopĺňa takto:
+>
+> 1. V § 5 ods. 1 sa na konci pripájajú tieto slová: „a monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie“.
+>
+> 2. V § 5 sa odsek 2 dopĺňa písmenom k), ktoré znie:
+>
+> „k) monitorovanie klimatických podmienok vhodných na liečenie v rozsahu a v lehotách podľa osobitného predpisu.5a)“.
+>
+> Poznámka pod čiarou k odkazu 5a znie:
+>
+> „5a) Tretia časť zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a o zmene a doplnení niektorých zákonov v znení neskorších predpisov. Vyhláška Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z. o požiadavkách na klimatické podmienky vhodné na liečenie a o rozsahu a podmienkach ich monitorovania.“.
+>
+> 3. § 5 sa dopĺňa odsekom 5, ktorý znie:
+>
+> „(5) Ústav vykonáva monitorovanie klimatických ukazovateľov a kvality ovzdušia v ustanovenom rozsahu podľa osobitného predpisu.6a) Prevádzkovanie spojené so zabezpečením elektrickej energie pre monitorovanie uhrádza držiteľ povolenia na prevádzkovanie prírodných liečebných kúpeľov. Ak je držiteľov povolenia na prevádzkovanie prírodných liečebných kúpeľov viac, podieľajú sa na úhrade nákladov všetci pomerne podľa počtu lôžok.“.
+>
+> Poznámka pod čiarou k odkazu 6a znie:
+>
+> „6a) § 3 vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z.“.
+>
+> 4. § 8 sa dopĺňa odsekom 3, ktorý znie:
+>
+> „(3) Účelom monitorovania a hodnotenia klimatických podmienok vhodných na liečenie podľa § 5 ods. 2 písm. k) je získanie kvalifikovaných údajov a informácii
+>
+> a) na konanie o uznaní klimatických podmienok vhodných na liečenie pre lokality vybrané na základe odporúčania štátnej kúpeľnej komisie6b) a
+>
+> b) na preukázanie zachovania uznaných klimatických podmienok vhodných na liečenie v miestach so štatútom kúpeľného miesta6c) s uznaním klimatických kúpeľov vhodných na liečenie.6d)“.
+>
+> Poznámky pod čiarou k odkazom 6b až 6d znejú:
+>
+> „6b) § 33 ods. 1 zákona č. 538/2005 Z. z.
+>
+> 6c) § 35 ods. 3 a 10 zákona č. 538/2005 Z. z.
+>
+> 6d) § 30 a 31 zákona č. 538/2005 Z. z.“.
+>
+> 5. § 9 sa dopĺňa odsekom 6, ktorý znie:
+>
+> „(6) Orgány štátnej správy, verejnej správy a samosprávy sú bez zbytočného odkladu povinné ústavu pri prevádzkovaní štátnej hydrologickej siete a štátnej meteorologickej siete poskytnúť potrebnú bezplatnú súčinnosť.“.
+>
+> 6. V § 13 sa za odsek 2 vkladá nový odsek 3, ktorý znie:
+>
+> „(3) Údaje na zistenie klimatických podmienok vhodných na liečenie ústav sprístupňuje podľa osobitného predpisu.10)“.
+>
+> Doterajšie odseky 3 a 4 sa označujú ako odseky 4 a 5.
+>
+> 7. V § 17 ods. 1 a 2 sa slová „§ 13 ods. 4“ nahrádzajú slovami „§ 13 ods. 5“.
+
+Čl. VI je novelizačný článok, ktorým zákon o ochrane ovzdušia mení a dopĺňa zákon č. 201/2009 Z. z. o štátnej hydrologickej službe a štátnej meteorologickej službe. Podľa Čl. IX nadobudol účinnosť až 1. januára 2027, teda s viac ako trojročným odstupom od účinnosti ostatných ustanovení zákona. Z tohto dôvodu bol do komentára doplnený až pri aktualizácii na znenie účinné od 1. 1. 2027; dovtedy išlo o text platný, ale neúčinný. Spoločným menovateľom zmien je začlenenie monitorovania a hodnotenia klimatických podmienok vhodných na liečenie do úloh štátnej meteorologickej služby a jeho prepojenie s úpravou podľa zákona č. 538/2005 Z. z. o prírodných liečivých vodách, prírodných liečebných kúpeľoch, kúpeľných miestach a prírodných minerálnych vodách a vyhlášky Ministerstva zdravotníctva Slovenskej republiky č. 87/2006 Z. z. o požiadavkách na klimatické podmienky vhodné na liečenie a o rozsahu a podmienkach ich monitorovania (poznámky pod čiarou 5a a 6a až 6d).
+
+Body 1 a 2 rozširujú vymedzenie štátnej meteorologickej služby v § 5 ods. 1 o „monitorovanie a hodnotenie klimatických podmienok vhodných na liečenie“ a dopĺňajú do výpočtu činností v § 5 ods. 2 nové písmeno k), podľa ktorého sa toto monitorovanie vykonáva v rozsahu a v lehotách podľa tretej časti zákona č. 538/2005 Z. z. a citovanej vyhlášky. Zákon č. 201/2009 Z. z. teda sám neurčuje, ktoré ukazovatele a ako často sa sledujú; ide o blanketovú úpravu, ktorej obsah dopĺňa kúpeľná legislatíva.
+
+Bod 3 zavádza nový § 5 ods. 5, ktorý ukladá ústavu monitorovať klimatické ukazovatele a kvalitu ovzdušia v rozsahu podľa § 3 vyhlášky č. 87/2006 Z. z. a súčasne rieši financovanie: náklady na prevádzkovanie spojené so zabezpečením elektrickej energie pre monitorovanie znáša držiteľ povolenia na prevádzkovanie prírodných liečebných kúpeľov. Ak je takých držiteľov viac, podieľajú sa na úhrade nákladov všetci pomerne podľa počtu lôžok. Z textu nevyplýva, že by na držiteľov povolenia prechádzali aj ostatné náklady monitorovania. Väzba na zákon o ochrane ovzdušia je tu najzreteľnejšia – údaje o kvalite ovzdušia v kúpeľných lokalitách dopĺňajú hodnotenie a riadenie kvality ovzdušia upravené v Čl. I, slúžia však inému, zdravotníckemu účelu.
+
+Príklad: V kúpeľnom mieste pôsobia dvaja držitelia povolenia na prevádzkovanie prírodných liečebných kúpeľov, jeden s 300 lôžkami a druhý so 100 lôžkami. Náklady na elektrickú energiu pre monitorovaciu stanicu si rozdelia v pomere 3 : 1.
+
+Bod 4 dopĺňa § 8 ods. 3, ktorý vymedzuje účel monitorovania a hodnotenia podľa § 5 ods. 2 písm. k): získať kvalifikované údaje a informácie jednak na konanie o uznaní klimatických podmienok vhodných na liečenie pre lokality vybrané na základe odporúčania štátnej kúpeľnej komisie (§ 33 ods. 1 zákona č. 538/2005 Z. z.), jednak na preukázanie zachovania uznaných klimatických podmienok v miestach so štatútom kúpeľného miesta (§ 35 ods. 3 a 10 a § 30 a 31 zákona č. 538/2005 Z. z.). Výsledky monitorovania sú tak podkladom pre rozhodovanie orgánov podľa kúpeľnej legislatívy, nie samostatným rozhodnutím.
+
+Bod 5 dopĺňa § 9 ods. 6 so všeobecnou povinnosťou orgánov štátnej správy, verejnej správy a samosprávy poskytnúť ústavu pri prevádzkovaní štátnej hydrologickej siete a štátnej meteorologickej siete bez zbytočného odkladu potrebnú bezplatnú súčinnosť. Táto povinnosť sa neobmedzuje len na kúpeľné monitorovanie, ale týka sa prevádzky oboch sietí ako celku.
+
+Bod 6 vkladá do § 13 nový odsek 3, podľa ktorého ústav sprístupňuje údaje na zistenie klimatických podmienok vhodných na liečenie podľa osobitného predpisu, na ktorý odkazuje poznámka pod čiarou 10 zákona č. 201/2009 Z. z. Doterajšie odseky 3 a 4 sa prečíslovali na odseky 4 a 5. Bod 7 na to legislatívno-technicky nadväzuje a v § 17 ods. 1 a 2 nahrádza odkaz na „§ 13 ods. 4“ odkazom na „§ 13 ods. 5“. Pri citovaní § 13 ods. 4 a 5 zákona č. 201/2009 Z. z. treba preto rozlišovať, či ide o znenie pred 1. 1. 2027, alebo po tomto dni.
+
+Účinnosťou sa novelizačné body Čl. VI premietli do textu zákona č. 201/2009 Z. z. a samostatne sa už neaplikujú. V praxi sa preto treba riadiť konsolidovaným znením zákona č. 201/2009 Z. z. Čl. VI zostáva významný najmä na určenie, odkedy jednotlivé povinnosti platia, a na výklad ich súvislosti s úpravou ochrany ovzdušia.
